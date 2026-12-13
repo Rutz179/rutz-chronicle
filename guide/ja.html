@@ -1,0 +1,213 @@
+<p class="lead">セッション記録は<b>設定なしですぐに</b>使えます。このガイドは、記録をインターネットにも残したいときだけ読めば大丈夫です。GitHub・Cloudflare の画面は英語なので、ボタン名も英語のまま書いています。</p>
+
+<h2>まず選ぶ</h2>
+<table>
+  <tr><th>方式</th><th>やること</th><th>できること</th></tr>
+  <tr><td><b>ファイルだけ</b></td><td>なし</td><td>セッションごとにHTMLファイル1つ。ダブルクリックで開き、Discordで送れます</td></tr>
+  <tr><td><b>保管庫</b></td><td>手順1〜4<br>約10分</td><td>すべての記録が自分のGitHub非公開リポジトリ1か所にまとまります</td></tr>
+  <tr><td><b>サイト</b></td><td>手順1〜6<br>約30分</td><td>プレイヤーがリンクで読めるサイト。許可したメールだけ入れます</td></tr>
+</table>
+<p>どの方式でもプレイヤーは何も設定しません。あとから変えても大丈夫です。</p>
+
+<h2>ファイルだけ使う（設定なし）</h2>
+<ol>
+  <li>チャット入力欄の上のボタン列で<b>本のアイコン</b>を押します。見えなければチャットに <code>/記録</code> と入力します。
+    <span class="see">→「セッション記録の書き出し」ウィンドウが開きます。</span></li>
+  <li><b>話者を確認</b>を押します。
+    <span class="see">→ 話したキャラクターの顔が並びます。おかしな画像は画像アイコンで変えられます。</span></li>
+  <li><b>HTMLファイルを保存</b>を押します。
+    <span class="see">→ ファイルがダウンロードされます。ダブルクリックするとブラウザで記録が開きます。</span></li>
+</ol>
+<p class="note">この方式だけなら、ここで終わりです。<b>サイトに公開</b>ボタンが灰色なのも正常です。</p>
+
+<h2>全体の流れ</h2>
+<svg class="chr-flow" viewBox="0 0 728 352" role="img" aria-label="ボタン1つで Foundry の記録が鍵付きサイトに載ります" xmlns="http://www.w3.org/2000/svg"><defs><marker id="chr-f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="chr-f-head" d="M0 0L10 5L0 10z"/></marker></defs><text class="chr-f-title" x="24" y="32">ボタン1つで Foundry の記録が鍵付きサイトに載ります</text><text class="chr-f-sub" x="24" y="52">点線はサイトなしで HTML ファイルだけ使う道</text><line class="chr-f-edge" x1="224.0" y1="120" x2="262.0" y2="120" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge" x1="464.0" y1="120" x2="502.0" y2="120" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge" x1="604" y1="160.0" x2="604" y2="242.0" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge" x1="504.0" y1="284" x2="466.0" y2="284" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge chr-f-dashed" x1="124" y1="160.0" x2="124" y2="242.0" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge chr-f-dashed" x1="224.0" y1="284" x2="262.0" y2="284" marker-end="url(#chr-f-arrow)"/><text class="chr-f-sub" x="134" y="206.0">設定なし</text><g><rect class="chr-f-box chr-f-main" x="24.0" y="80.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="124" y="106" text-anchor="middle">Foundry（GM）</text><text class="chr-f-line" x="124" y="126" text-anchor="middle">本のアイコンか /記録</text><text class="chr-f-line" x="124" y="144" text-anchor="middle">サイトに公開をクリック</text></g><g><rect class="chr-f-box" x="264.0" y="80.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="364" y="106" text-anchor="middle">GitHub 非公開リポジトリ</text><text class="chr-f-line" x="364" y="126" text-anchor="middle">記録と肖像画の保管庫</text><text class="chr-f-line" x="364" y="144" text-anchor="middle">全キャンペーンをここに</text></g><g><rect class="chr-f-box" x="504.0" y="80.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="604" y="106" text-anchor="middle">Cloudflare</text><text class="chr-f-line" x="604" y="126" text-anchor="middle">リポジトリをサイトに</text><text class="chr-f-line" x="604" y="144" text-anchor="middle">公開の1〜2分後に反映</text></g><g><rect class="chr-f-box" x="504.0" y="244.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="604" y="270" text-anchor="middle">Cloudflare Access</text><text class="chr-f-line" x="604" y="290" text-anchor="middle">登録したメールだけ通す</text><text class="chr-f-line" x="604" y="308" text-anchor="middle">メールのコードで入室</text></g><g><rect class="chr-f-box" x="264.0" y="244.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="364" y="270" text-anchor="middle">プレイヤー</text><text class="chr-f-line" x="364" y="290" text-anchor="middle">リンクを開きメール入力</text><text class="chr-f-line" x="364" y="308" text-anchor="middle">スマホ・PCで読む</text></g><g><rect class="chr-f-box chr-f-dashed" x="24.0" y="244.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="124" y="270" text-anchor="middle">HTMLファイルを保存</text><text class="chr-f-line" x="124" y="290" text-anchor="middle">設定なしでファイル1つ</text><text class="chr-f-line" x="124" y="308" text-anchor="middle">Discordでそのまま共有</text></g></svg>
+<p>下の手順は、これらの箱を最初に一度だけつなぐ作業です。保管庫だけなら手順4までで終わりです。</p>
+<p class="note">サイトはGMごとに別々です。ささやきを含む記録や購入したトークン画像を、他人のサーバーに集めないためです。</p>
+
+<h2>知っておく言葉</h2>
+<table>
+  <tr><th>言葉</th><th>意味</th></tr>
+  <tr><td>GitHub</td><td>ファイルをインターネットに保管してくれる無料サービス</td></tr>
+  <tr><td>リポジトリ（repository）</td><td>GitHubの中に作る自分のフォルダ。記録はここにたまります</td></tr>
+  <tr><td>非公開（Private）</td><td>自分だけが見られるという意味</td></tr>
+  <tr><td>トークン（token）</td><td>Foundryが自分のリポジトリにファイルを入れるときに使うパスワード</td></tr>
+  <tr><td>公開</td><td>記録をリポジトリ（とサイト）に上げること</td></tr>
+  <tr><td>Cloudflare</td><td>リポジトリのファイルをWebサイトとして見せてくれる無料サービス</td></tr>
+  <tr><td>デプロイ（Deploy）</td><td>Cloudflareがサイトを作り直して載せること</td></tr>
+  <tr><td>Access</td><td>Cloudflareの鍵の機能。許可したメールだけ入れます</td></tr>
+</table>
+
+<h2>必要なもの</h2>
+<table>
+  <tr><th>もの</th><th>費用</th><th>いつ必要</th></tr>
+  <tr><td>GitHubアカウント</td><td>無料</td><td>保管庫・サイト</td></tr>
+  <tr><td>Cloudflareアカウント</td><td>無料</td><td>サイトのみ</td></tr>
+  <tr><td>支払いカード</td><td>請求なし</td><td>サイトのみ。Accessを初めて有効にするとき、無料プランでもカード入力を求められます。保護者のカードなら先に許可をもらいましょう</td></tr>
+</table>
+<p>Accessの無料プランは50人までなので、プレイヤー全員を入れても足ります。</p>
+
+<h2>手順1 — GitHubにリポジトリを作る</h2>
+<ol>
+  <li>GitHubアカウントがなければ、<a href="https://github.com/signup">github.com/signup</a> で先に作ります（無料）。あればログインだけします。</li>
+  <li><a href="https://github.com/new">github.com/new</a> を開きます。
+    <span class="see">→ 新しいリポジトリを作る画面が出ます。</span></li>
+  <li><b>Repository name</b> に名前を書きます。英小文字と <code>-</code> だけを使います。例：<code>session-logs</code></li>
+  <li><b>Private</b> を選びます。</li>
+  <li><b>Add README</b> をオンにします。（空のリポジトリには公開できないためです）</li>
+  <li>緑の <b>Create repository</b> ボタンを押します。
+    <span class="see">→ リポジトリの画面が開き、<code>README.md</code> ファイルが1つ見えます。</span></li>
+  <li>ブラウザのアドレス欄で、<code>github.com/</code> の後ろの <code>ユーザー名/session-logs</code> の部分をメモ帳に書いておきます。手順3で使います。</li>
+</ol>
+
+<h2>手順2 — トークン（パスワード）を作る</h2>
+<p>トークンは、Foundryが手順1のリポジトリにファイルを上げるときに使うパスワードです。そのリポジトリ1つだけに、ファイルの読み書きだけができるように作ります。</p>
+<ol>
+  <li>GitHub画面の右上の<b>プロフィール画像</b>を押します。
+    <span class="see">→ メニューが開きます。</span></li>
+  <li><b>Settings</b> を押します。</li>
+  <li>左のメニューの一番下の <b>Developer settings</b> を押します。</li>
+  <li>左の <b>Personal access tokens</b> を押します。</li>
+  <li>その下の <b>Fine-grained tokens</b> を押します。</li>
+  <li><b>Generate new token</b> を押します。GitHubのパスワードをもう一度聞かれたら入力します。
+    <span class="see">→ トークンを作る長い画面が出ます。</span></li>
+  <li><b>Token name</b> に好きな名前を書きます。例：<code>Foundry session log</code></li>
+  <li><b>Expiration</b>（使える期間）を長めに選びます。例：1年。期限が切れると公開が止まり、新しいトークンが必要になります。</li>
+  <li><b>Repository access</b> で <b>Only select repositories</b> を選びます。</li>
+  <li>出てきた一覧から手順1のリポジトリ（<code>session-logs</code>）を選びます。</li>
+  <li><b>Permissions</b> の <b>Repository permissions</b> で <b>Contents</b> の行を探します。</li>
+  <li><b>Contents</b> を <b>Read and write</b> にします。ほかの行はさわりません。</li>
+  <li>一番下の <b>Generate token</b> を押します。
+    <span class="see">→ <code>github_pat_</code> で始まる長い文字が出ます。</span></li>
+  <li>その文字をコピーして、メモ帳に貼っておきます。</li>
+</ol>
+<p class="note">トークンはこの画面で一度しか表示されません。見逃したら削除して作り直してください。トークンはパスワードと同じなので、Discordや画面共有で人に見せないでください。</p>
+
+<h2>手順3 — Foundryに入れる</h2>
+<ol>
+  <li>このガイドウィンドウの一番下の<b>オンライン設定を開く</b>を押します。
+    <span class="see">→「オンライン記録」ウィンドウが開きます。</span></li>
+  <li><b>GitHubリポジトリ</b>に、手順1でメモした <code>ユーザー名/session-logs</code> を書きます。</li>
+  <li><b>ブランチ</b>は <code>main</code> のままにします。</li>
+  <li><b>GitHubトークン</b>に、手順2でコピーした <code>github_pat_…</code> を貼ります。
+    <span class="see">→ 文字が点で隠れて見えるのが正常です。</span></li>
+  <li>Cloudflareの2つの欄は空のままにします。</li>
+  <li><b>保存</b>を押します。
+    <span class="see">→「オンライン設定を保存しました。」が少し表示されます。</span></li>
+</ol>
+<p>ガイドウィンドウを閉じてしまったら：右サイドバーの歯車（⚙）タブ → <b>Configure Settings</b>（設定の構成）→ <b>Rutz's Session Chronicle</b> → <b>オンライン設定</b>。</p>
+<p>トークンは今使っているブラウザにだけ保存され、プレイヤーには見えません。別のPCから公開するときは、そのPCでも一度入れてください。</p>
+
+<h2>手順4 — 最初の公開</h2>
+<ol>
+  <li>チャット入力欄の上の<b>本のアイコン</b>を押します（またはチャットに <code>/記録</code>）。</li>
+  <li><b>話者を確認</b>を押します。</li>
+  <li><b>サイトに公開</b>を押します。もう灰色ではありません。
+    <span class="see">→ ウィンドウの下に「公開完了」と出ます。</span></li>
+  <li>GitHubのリポジトリ画面を再読み込み（F5）します。
+    <span class="see">→ <code>wrangler.jsonc</code> ファイルと <code>public</code> フォルダが見えれば成功です。</span></li>
+</ol>
+<p class="note"><b>保管庫</b>だけなら、ここで終わりです。公開するたびにリポジトリに記録がたまります。見方は下の<b>自分のPCで見る</b>にあります。</p>
+
+<h2>手順5 — Cloudflareでサイトを作る（サイトのみ）</h2>
+<p>手順4の最初の公開が終わってから行います。リポジトリにできた <code>wrangler.jsonc</code> が、Cloudflareに「<code>public</code> フォルダをサイトとして見せて」と伝えます。</p>
+<ol>
+  <li><a href="https://dash.cloudflare.com">dash.cloudflare.com</a> を開いてログインします。アカウントがなければ、その画面で新しく作ります（無料）。</li>
+  <li>左のメニューで <b>Compute</b> を押します。</li>
+  <li><b>Workers &amp; Pages</b> を押します。</li>
+  <li><b>Create application</b> を押します。</li>
+  <li><b>Continue with GitHub</b> を押します。初めてならGitHubとの接続を許可する画面が出るので、承認します。</li>
+  <li>リポジトリの一覧から手順1のリポジトリ（<code>session-logs</code>）を選びます。
+    <span class="see">→ 設定欄がいくつかある画面が出ます。</span></li>
+  <li>欄を下の表のとおりにします。</li>
+  <li><b>Deploy</b> を押します。
+    <span class="see">→ 1分ほどで緑の表示が出れば成功です。</span></li>
+  <li>プロジェクトの <b>Domains</b> タブを押し、<code>https://session-logs.アカウント名.workers.dev</code> のようなアドレスをコピーします。</li>
+  <li>Foundryに戻って<b>オンライン設定</b>を開きます。</li>
+  <li><b>サイトのアドレス</b>にコピーしたアドレスを貼り、<b>保存</b>を押します。</li>
+</ol>
+<table>
+  <tr><th>欄</th><th>入れる値</th></tr>
+  <tr><td>Project name</td><td>手順1のリポジトリ名と同じ（例：<code>session-logs</code>）。これがサイトのアドレスの先頭になります</td></tr>
+  <tr><td>Build command</td><td>空欄</td></tr>
+  <tr><td>Deploy command</td><td><code>npx wrangler deploy</code> のまま</td></tr>
+  <tr><td>Preview command</td><td>そのまま</td></tr>
+  <tr><td>Enable Preview builds</td><td>オフでよい（使いません）</td></tr>
+  <tr><td>Protect with Cloudflare Access</td><td>オフ（手順6でオンにします）</td></tr>
+  <tr><td>Advanced settings</td><td>そのまま</td></tr>
+</table>
+<p>これ以降は、Foundryから公開するたびにCloudflareが自動でサイトを作り直します。</p>
+<p class="note">Project nameをリポジトリ名と違う名前にしたときは、オンライン設定の<b>Cloudflareのプロジェクト名</b>に同じ名前を書いて、もう一度公開してください。</p>
+
+<h2>手順6 — 許可したメールだけ入れるようにする（サイトのみ）</h2>
+<p>Cloudflareのメニュー名が変わりつつあるため、<b>Access</b> が <b>Access controls</b> と表示されることもあります。</p>
+<h3>A. Zero Trust を有効にする（最初の1回）</h3>
+<ol>
+  <li>Cloudflareダッシュボードの左メニューで <b>Zero Trust</b> を押します。</li>
+  <li><b>Team name</b> に好きな英字の名前を書きます。</li>
+  <li><b>Free</b> プランを選びます。</li>
+  <li>カード情報を入れます。無料プランなので請求はありません。</li>
+</ol>
+<h3>B. メールコードでのログインを有効にする</h3>
+<ol>
+  <li>Zero Trust 画面で <b>Settings</b> を押します。</li>
+  <li><b>Authentication</b> を押します。</li>
+  <li><b>Login methods</b> に <b>One-time PIN</b> があるか見ます。なければ <b>Add</b> を押して追加します。</li>
+</ol>
+<h3>C. プレイヤーのメールを許可する</h3>
+<ol>
+  <li><b>Workers &amp; Pages</b> に戻り、自分のプロジェクト（<code>session-logs</code>）を押します。</li>
+  <li>上のタブの並びの端にある <b>Access</b> タブを押します。見えなければ › 矢印を押します。</li>
+  <li><b>Protect this Worker behind Access</b> をオンにします。</li>
+  <li>範囲は <b>All traffic</b> を選びます。</li>
+  <li><b>Authentication policy</b> に、自分とプレイヤーのメールアドレスを入れます。</li>
+  <li><b>Apply Access</b> を押します。</li>
+</ol>
+<p class="note">メールを1つずつ入れる欄がないとき：Zero Trust → <b>Access</b> → <b>Applications</b> → プロジェクト名のアプリ → <b>Policies</b> → Include で Selector <b>Emails</b> を使って入れます。<b>Email domain</b> に <code>gmail.com</code> を入れると、Gmailを使う全員が入れてしまうので使わないでください。</p>
+<h3>D. 確認</h3>
+<ol>
+  <li>ブラウザのシークレットウィンドウを開きます（Chrome：Ctrl+Shift+N）。</li>
+  <li>サイトのアドレスを入れます。
+    <span class="see">→ Cloudflareのログイン画面が出れば成功です。</span></li>
+</ol>
+<p>あとからプレイヤーを足すときは、同じポリシーにメールアドレスを追加するだけです。</p>
+
+<h2>プレイヤーがサイトに入る方法</h2>
+<ol>
+  <li>リンクを開き、GMが登録したメールアドレスを入れます。</li>
+  <li>メールで届いた数字のコードを入れます。（Gmailは迷惑メール・プロモーションも確認）</li>
+</ol>
+<blockquote>セッション記録：https://session-logs.アカウント名.workers.dev — 登録したメールアドレスを入れるとコードが届きます。見当たらなければ迷惑メールも確認してください。</blockquote>
+
+<h2>自分のPCで見る</h2>
+<table>
+  <tr><th>方式</th><th>方法</th></tr>
+  <tr><td>ファイルだけ</td><td>書き出しウィンドウの<b>HTMLファイルを保存</b> → ファイルをダブルクリック</td></tr>
+  <tr><td>保管庫</td><td>GitHubリポジトリの <b>Code</b> → <b>Download ZIP</b> → 展開して <code>public/index.html</code> をダブルクリック。新しく公開したら再ダウンロード</td></tr>
+  <tr><td>サイト</td><td>サイト左下の<b>全体をダウンロード</b> → 展開して <code>index.html</code>。セッション1つならセッション画面の<b>HTMLで保存</b></td></tr>
+</table>
+
+<h2>困ったとき</h2>
+<table>
+  <tr><th>こんなとき</th><th>こうする</th></tr>
+  <tr><td><b>サイトに公開</b>が灰色</td><td>ファイルだけなら正常。それ以外は手順3を確認。トークンはブラウザごとに入力します</td></tr>
+  <tr><td>「リポジトリが空です」</td><td>GitHubのリポジトリにREADMEを追加して、もう一度公開</td></tr>
+  <tr><td>エラーに <code>401</code></td><td>トークンが違うか期限切れ → 手順2で作り直す</td></tr>
+  <tr><td>エラーに <code>403</code> / <code>404</code></td><td><code>ユーザー名/リポジトリ</code> の綴り、トークンで選んだリポジトリ、<b>Contents: Read and write</b> を確認</td></tr>
+  <tr><td>Cloudflareが失敗：<code>Could not detect a directory containing static files</code></td><td>最初の公開の前に接続したので、まだ <code>wrangler.jsonc</code> がありません。Foundryから一度公開すれば自動でやり直します</td></tr>
+  <tr><td>Cloudflareが失敗：名前（name）が一致しない</td><td>オンライン設定の<b>Cloudflareのプロジェクト名</b>を Cloudflare の Project name と同じに → もう一度公開</td></tr>
+  <tr><td>公開したのにサイトが変わらない</td><td>1〜2分後に再読み込み。プロジェクトの <b>Deployments</b> タブで確認</td></tr>
+  <tr><td><b>Continue to Pages</b> で作ったら404・真っ白</td><td>Pagesプロジェクトの <b>Settings</b> → <b>Builds</b> で出力先を <code>public</code> に → もう一度公開</td></tr>
+  <tr><td>ログインコードのメールが来ない</td><td>迷惑メールを確認。許可していないメールには一切送られません。手順6 B を確認</td></tr>
+  <tr><td>ログインなしで開いてしまう</td><td>手順6 C をもう一度確認 → シークレットウィンドウで開き直す</td></tr>
+  <tr><td>本のアイコンが見えない</td><td>チャットに <code>/記録</code> と入力、または設定の構成 → <b>セッション記録</b> → <b>書き出しウィンドウを開く</b>。ショートカットは「操作の設定」で指定できます</td></tr>
+  <tr><td>肖像画の代わりにイニシャル</td><td>書き出しウィンドウの話者一覧で、画像アイコンから画像を変更</td></tr>
+</table>
+
+<h2>参考</h2>
+<ul>
+  <li><a href="https://docs.github.com/ja/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens">GitHub — 個人用アクセストークン</a></li>
+  <li><a href="https://developers.cloudflare.com/workers/ci-cd/builds/">Cloudflare Workers — Git からのビルド</a></li>
+  <li><a href="https://developers.cloudflare.com/workers/configuration/cloudflare-access/">Cloudflare Workers — Access で保護</a></li>
+  <li><a href="https://developers.cloudflare.com/learning-paths/cybersafe/account-creation/create-zero-trust-org/">Cloudflare — Zero Trust 組織の作成</a></li>
+</ul>

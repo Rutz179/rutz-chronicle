@@ -1,0 +1,166 @@
+{
+  "RUTZCHR": {
+    "Title": "Export Session Log",
+    "Open": "Export session log",
+    "Initiative": "Initiative",
+    "Tab": {
+      "Live": "Current chat",
+      "Legacy": "Import old .txt"
+    },
+    "Field": {
+      "Campaign": "Campaign",
+      "CampaignIdHint": "Letters/numbers ID for site links; keep one per campaign.",
+      "Session": "Session",
+      "TitlePh": "Session title",
+      "DateHint": "Empty = date of the first message",
+      "Summary": "Summary",
+      "SummaryPh": "One or two lines for the session list (optional)"
+    },
+    "History": {
+      "Label": "Recent exports",
+      "Last": "Last published {date}"
+    },
+    "Range": {
+      "Label": "Range",
+      "Since": "Since last export ({n})",
+      "All": "All chat ({n})",
+      "Custom": "Period",
+      "Count": "{n} msgs"
+    },
+    "Legacy": {
+      "File": "Text file",
+      "Pick": "Choose file",
+      "Mappings": "Old mappings.json",
+      "MappingsHint": "Import the old converter's name→image table as aliases",
+      "MappingsDone": "Imported {n} aliases",
+      "Hint": "Foundry 'Export Chat Log' txt. Number and title come from the file name (Campaign_30_Title)."
+    },
+    "Speakers": {
+      "Title": "{n} speakers",
+      "Missing": "{n} without image",
+      "Check": "Check speakers",
+      "Recheck": "Check again",
+      "Pick": "Change image (remembered)",
+      "Crop": "Adjust face position",
+      "Reset": "Back to automatic"
+    },
+    "Source": {
+      "stamp": "Recorded in play",
+      "token": "Token",
+      "actor": "Actor",
+      "user": "User avatar",
+      "alias": "Set by you",
+      "compendium": "Compendium art",
+      "missing": "Couldn't read image",
+      "none": "No image"
+    },
+    "Crop": {
+      "Title": "Face position",
+      "Hint": "Drag to move, wheel or slider to zoom",
+      "Reset": "Default",
+      "Save": "Save"
+    },
+    "DeleteAfter": "Delete exported messages from chat after publishing",
+    "DeleteConfirm": {
+      "Title": "Clean chat",
+      "Body": "Delete {n} exported messages from chat? This can't be undone."
+    },
+    "SaveHtml": "Save HTML file",
+    "Publish": "Publish to site",
+    "Mark": {
+      "Speaker": "Scene"
+    },
+    "Status": {
+      "Index": "Reading compendium names {i}/{n}",
+      "Match": "Matching names {i}/{n}",
+      "Avatars": "Making portraits {i}/{n}",
+      "Inline": "Card images {i}/{n}",
+      "Ready": "{n} messages ready",
+      "Html": "Building HTML…",
+      "HtmlDone": "HTML file saved",
+      "Connect": "Connecting to GitHub…",
+      "Upload": "Uploading {i}/{n}",
+      "Commit": "Committing…",
+      "Published": "Published ({n} files changed). The site updates in a moment.",
+      "Read": "Reading messages {i}/{n}"
+    },
+    "Errors": {
+      "GMOnly": "GM only.",
+      "NoMessages": "No messages in the selected range.",
+      "NoTxt": "Choose a .txt file first.",
+      "NoRepo": "Enter the GitHub repository and token in the online settings first.",
+      "NoRepoShort": "Needs repository and token in online settings",
+      "EmptyRepo": "The repository is empty. Add a README on GitHub and try again.",
+      "ImageLoad": "Couldn't load the image.",
+      "Mappings": "Couldn't read mappings.json"
+    },
+    "Settings": {
+      "Menu": {
+        "Name": "Session log",
+        "Label": "Open export window",
+        "Hint": "Same window as the chat button. No button? Type /chronicle."
+      },
+      "Repo": {
+        "Name": "GitHub repository",
+        "Hint": "owner/repo. A private repository is recommended."
+      },
+      "Branch": {
+        "Name": "Branch"
+      },
+      "CfName": {
+        "Name": "Cloudflare project name",
+        "Hint": "Same as the project name in Cloudflare, e.g. gm-logs"
+      },
+      "SiteUrl": {
+        "Name": "Site URL",
+        "Hint": "e.g. https://gm-logs.your-account.workers.dev (for links after publishing)"
+      },
+      "Token": {
+        "Name": "GitHub token",
+        "Hint": "Stored in this browser only. Contents read/write on the repository only."
+      },
+      "Stamp": {
+        "Name": "Record portraits during play",
+        "Hint": "Keeps each speaker's image path, even after tokens are deleted."
+      }
+    },
+    "Guide": {
+      "Title": "Setup guide",
+      "OpenSettings": "Open online settings",
+      "OpenExport": "Open export window",
+      "LoadError": "Couldn't load the guide."
+    },
+    "Transfer": {
+      "Title": "Move connection settings",
+      "Hint": "Saved in this browser for every world. Use a file for another PC.",
+      "World": "This world",
+      "Browser": "This browser",
+      "None": "none",
+      "UseSaved": "Use this browser's settings",
+      "Import": "Import from file",
+      "Export": "Export to file",
+      "WithToken": "Include the GitHub token (don't share the file)",
+      "Applied": "Connection settings applied: {repo}",
+      "NoToken": "No token in this browser yet. Add it in the online settings.",
+      "BadFile": "That isn't a connection settings file."
+    },
+    "Online": {
+      "Title": "Online logs",
+      "Intro": "Only needed to upload logs to a GitHub archive or a site.",
+      "GitHub": "GitHub archive",
+      "Cloudflare": "Cloudflare site (optional)",
+      "Save": "Save",
+      "Saved": "Online settings saved.",
+      "Menu": {
+        "Name": "Online logs",
+        "Label": "Online settings",
+        "Hint": "GitHub archive and site connection. Not needed for HTML files."
+      }
+    },
+    "Card": {
+      "Speaker": "Session Chronicle",
+      "Text": "To keep your session logs online too, press this button and follow the guide.",
+      "Button": "Open setup guide"
+    }
+  }
+}

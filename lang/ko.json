@@ -1,0 +1,166 @@
+{
+  "RUTZCHR": {
+    "Title": "세션 기록 내보내기",
+    "Open": "세션 기록 내보내기",
+    "Initiative": "이니셔티브",
+    "Tab": {
+      "Live": "이번 채팅",
+      "Legacy": "예전 txt 가져오기"
+    },
+    "Field": {
+      "Campaign": "캠페인",
+      "CampaignIdHint": "사이트 주소에 쓰는 영문·숫자 ID. 캠페인마다 고정하세요.",
+      "Session": "세션",
+      "TitlePh": "세션 제목",
+      "DateHint": "비우면 첫 메시지 날짜",
+      "Summary": "요약",
+      "SummaryPh": "목록에 보일 한두 줄 (선택)"
+    },
+    "History": {
+      "Label": "최근 내보내기",
+      "Last": "마지막 발행 {date}"
+    },
+    "Range": {
+      "Label": "범위",
+      "Since": "마지막 내보내기 이후 ({n})",
+      "All": "전체 채팅 ({n})",
+      "Custom": "기간",
+      "Count": "{n}개"
+    },
+    "Legacy": {
+      "File": "txt 파일",
+      "Pick": "파일 선택",
+      "Mappings": "예전 mappings.json",
+      "MappingsHint": "예전 변환기의 이름-이미지 표를 별칭으로 가져옵니다",
+      "MappingsDone": "별칭 {n}개를 가져왔습니다",
+      "Hint": "Foundry '채팅 로그 내보내기' txt. 번호·제목은 파일 이름(캠페인_30화_제목)에서 읽습니다."
+    },
+    "Speakers": {
+      "Title": "화자 {n}명",
+      "Missing": "이미지 없음 {n}",
+      "Check": "화자 확인",
+      "Recheck": "다시 확인",
+      "Pick": "이미지 바꾸기 (다음에도 기억)",
+      "Crop": "얼굴 위치 조정",
+      "Reset": "자동 선택으로 되돌리기"
+    },
+    "Source": {
+      "stamp": "플레이 중 기록",
+      "token": "토큰",
+      "actor": "액터",
+      "user": "유저 아바타",
+      "alias": "직접 지정",
+      "compendium": "컴펜디움 아트",
+      "missing": "이미지를 못 읽음",
+      "none": "이미지 없음"
+    },
+    "Crop": {
+      "Title": "얼굴 위치",
+      "Hint": "드래그로 이동, 휠·슬라이더로 확대",
+      "Reset": "기본값",
+      "Save": "저장"
+    },
+    "DeleteAfter": "발행 후 내보낸 메시지를 채팅에서 삭제",
+    "DeleteConfirm": {
+      "Title": "채팅 정리",
+      "Body": "내보낸 메시지 {n}개를 채팅에서 삭제할까요? 되돌릴 수 없습니다."
+    },
+    "SaveHtml": "HTML 파일 저장",
+    "Publish": "사이트에 발행",
+    "Mark": {
+      "Speaker": "장면"
+    },
+    "Status": {
+      "Index": "컴펜디움 이름 읽는 중 {i}/{n}",
+      "Match": "이름 매칭 {i}/{n}",
+      "Avatars": "초상화 만드는 중 {i}/{n}",
+      "Inline": "카드 이미지 {i}/{n}",
+      "Ready": "메시지 {n}개 준비됨",
+      "Html": "HTML 만드는 중…",
+      "HtmlDone": "HTML 파일을 저장했습니다",
+      "Connect": "GitHub 연결 중…",
+      "Upload": "올리는 중 {i}/{n}",
+      "Commit": "커밋 중…",
+      "Published": "발행 완료 (파일 {n}개 변경). 잠시 뒤 사이트에 반영됩니다.",
+      "Read": "메시지 읽는 중 {i}/{n}"
+    },
+    "Errors": {
+      "GMOnly": "GM만 사용할 수 있습니다.",
+      "NoMessages": "선택한 범위에 메시지가 없습니다.",
+      "NoTxt": "txt 파일을 먼저 선택하세요.",
+      "NoRepo": "온라인 설정에서 GitHub 저장소와 토큰을 먼저 입력하세요.",
+      "NoRepoShort": "온라인 설정에서 저장소·토큰 입력 필요",
+      "EmptyRepo": "저장소가 비어 있습니다. GitHub에서 README를 하나 만든 뒤 다시 시도하세요.",
+      "ImageLoad": "이미지를 불러올 수 없습니다.",
+      "Mappings": "mappings.json을 읽지 못했습니다"
+    },
+    "Settings": {
+      "Menu": {
+        "Name": "세션 기록",
+        "Label": "내보내기 창 열기",
+        "Hint": "채팅 위 버튼과 같은 창입니다. 버튼이 없으면 /기록 으로 여세요."
+      },
+      "Repo": {
+        "Name": "GitHub 저장소",
+        "Hint": "owner/repo 형식. 비공개 저장소 권장."
+      },
+      "Branch": {
+        "Name": "브랜치"
+      },
+      "CfName": {
+        "Name": "Cloudflare 프로젝트 이름",
+        "Hint": "Cloudflare 프로젝트 이름과 같게. 예: gm-logs"
+      },
+      "SiteUrl": {
+        "Name": "사이트 주소",
+        "Hint": "예: https://gm-logs.내계정.workers.dev (발행 후 링크용)"
+      },
+      "Token": {
+        "Name": "GitHub 토큰",
+        "Hint": "이 브라우저에만 저장됩니다. 저장소 Contents 읽기/쓰기 권한만."
+      },
+      "Stamp": {
+        "Name": "플레이 중 초상화 기록",
+        "Hint": "메시지에 화자 이미지 경로를 남겨, 토큰을 지워도 찾게 합니다."
+      }
+    },
+    "Guide": {
+      "Title": "셋업 가이드",
+      "OpenSettings": "온라인 설정 열기",
+      "OpenExport": "내보내기 창 열기",
+      "LoadError": "가이드를 불러오지 못했습니다."
+    },
+    "Transfer": {
+      "Title": "연결 설정 옮기기",
+      "Hint": "연결은 이 브라우저에 기억돼 다른 월드에서도 쓰입니다. 다른 PC로는 파일로 옮기세요.",
+      "World": "이 월드",
+      "Browser": "이 브라우저",
+      "None": "없음",
+      "UseSaved": "이 브라우저 설정 쓰기",
+      "Import": "파일에서 가져오기",
+      "Export": "파일로 내보내기",
+      "WithToken": "GitHub 토큰도 넣기 (파일을 남에게 주지 마세요)",
+      "Applied": "연결 설정을 적용했어요: {repo}",
+      "NoToken": "이 브라우저에 토큰이 없어요. 온라인 설정에서 넣어 주세요.",
+      "BadFile": "연결 설정 파일이 아니에요."
+    },
+    "Online": {
+      "Title": "온라인 기록",
+      "Intro": "GitHub 보관함이나 사이트에 기록을 올릴 때만 필요합니다.",
+      "GitHub": "GitHub 보관함",
+      "Cloudflare": "Cloudflare 사이트 (선택)",
+      "Save": "저장",
+      "Saved": "온라인 설정을 저장했습니다.",
+      "Menu": {
+        "Name": "온라인 기록",
+        "Label": "온라인 설정",
+        "Hint": "GitHub 보관함·사이트 연결. HTML 파일 저장에는 필요 없습니다."
+      }
+    },
+    "Card": {
+      "Speaker": "세션 기록",
+      "Text": "세션 기록을 온라인에도 보관하고 싶다면, 이 버튼을 누르고 가이드를 따라 하세요.",
+      "Button": "셋업 가이드 열기"
+    }
+  }
+}

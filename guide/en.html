@@ -1,0 +1,213 @@
+<p class="lead">Session Chronicle works <b>right away, with no setup</b>. Follow this guide only if you also want to keep your logs online. GitHub and Cloudflare screens are in English, so their button names are written as they appear.</p>
+
+<h2>Pick a way first</h2>
+<table>
+  <tr><th>Way</th><th>What to do</th><th>What you get</th></tr>
+  <tr><td><b>Files only</b></td><td>Nothing</td><td>One HTML file per session. Double-click to open it; send it on Discord</td></tr>
+  <tr><td><b>Archive</b></td><td>Steps 1–4<br>about 10 min</td><td>All your logs in one private GitHub repository</td></tr>
+  <tr><td><b>Site</b></td><td>Steps 1–6<br>about 30 min</td><td>A website your players read from a link. Only emails you allow get in</td></tr>
+</table>
+<p>Players set up nothing in any of them. You can switch later.</p>
+
+<h2>Files only (no setup)</h2>
+<ol>
+  <li>Click the <b>book icon</b> in the button row above the chat input. If you can't see it, type <code>/chronicle</code> in chat.
+    <span class="see">→ The "Export Session Log" window opens.</span></li>
+  <li>Click <b>Check speakers</b>.
+    <span class="see">→ The faces of everyone who spoke appear. Use the picture icon to change a wrong one.</span></li>
+  <li>Click <b>Save HTML file</b>.
+    <span class="see">→ A file downloads. Double-click it and the log opens in your browser.</span></li>
+</ol>
+<p class="note">If this is all you need, you're done. A grey <b>Publish to site</b> button is normal.</p>
+
+<h2>How it fits together</h2>
+<svg class="chr-flow" viewBox="0 0 728 352" role="img" aria-label="One button puts the Foundry log on a locked site" xmlns="http://www.w3.org/2000/svg"><defs><marker id="chr-f-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="chr-f-head" d="M0 0L10 5L0 10z"/></marker></defs><text class="chr-f-title" x="24" y="32">One button puts the Foundry log on a locked site</text><text class="chr-f-sub" x="24" y="52">Dashed path: just an HTML file, no site</text><line class="chr-f-edge" x1="224.0" y1="120" x2="262.0" y2="120" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge" x1="464.0" y1="120" x2="502.0" y2="120" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge" x1="604" y1="160.0" x2="604" y2="242.0" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge" x1="504.0" y1="284" x2="466.0" y2="284" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge chr-f-dashed" x1="124" y1="160.0" x2="124" y2="242.0" marker-end="url(#chr-f-arrow)"/><line class="chr-f-edge chr-f-dashed" x1="224.0" y1="284" x2="262.0" y2="284" marker-end="url(#chr-f-arrow)"/><text class="chr-f-sub" x="134" y="206.0">no setup</text><g><rect class="chr-f-box chr-f-main" x="24.0" y="80.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="124" y="106" text-anchor="middle">Foundry (GM)</text><text class="chr-f-line" x="124" y="126" text-anchor="middle">Book icon or /chronicle</text><text class="chr-f-line" x="124" y="144" text-anchor="middle">Click Publish to site</text></g><g><rect class="chr-f-box" x="264.0" y="80.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="364" y="106" text-anchor="middle">Private GitHub repo</text><text class="chr-f-line" x="364" y="126" text-anchor="middle">Stores logs and portraits</text><text class="chr-f-line" x="364" y="144" text-anchor="middle">All campaigns in one place</text></g><g><rect class="chr-f-box" x="504.0" y="80.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="604" y="106" text-anchor="middle">Cloudflare</text><text class="chr-f-line" x="604" y="126" text-anchor="middle">Serves the repo as a site</text><text class="chr-f-line" x="604" y="144" text-anchor="middle">Updates 1–2 min later</text></g><g><rect class="chr-f-box" x="504.0" y="244.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="604" y="270" text-anchor="middle">Cloudflare Access</text><text class="chr-f-line" x="604" y="290" text-anchor="middle">Only listed emails get in</text><text class="chr-f-line" x="604" y="308" text-anchor="middle">Log in with an emailed code</text></g><g><rect class="chr-f-box" x="264.0" y="244.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="364" y="270" text-anchor="middle">Players</text><text class="chr-f-line" x="364" y="290" text-anchor="middle">Open link, enter email</text><text class="chr-f-line" x="364" y="308" text-anchor="middle">Read on phone or PC</text></g><g><rect class="chr-f-box chr-f-dashed" x="24.0" y="244.0" width="200" height="80" rx="8"/><text class="chr-f-name" x="124" y="270" text-anchor="middle">Save HTML file</text><text class="chr-f-line" x="124" y="290" text-anchor="middle">One file, no setup</text><text class="chr-f-line" x="124" y="308" text-anchor="middle">Share it on Discord</text></g></svg>
+<p>The steps below connect these boxes once. For Archive, stop after Step 4.</p>
+<p class="note">Each GM has their own site. That keeps logs with whispers and purchased token art off anyone else's server.</p>
+
+<h2>Words you'll see</h2>
+<table>
+  <tr><th>Word</th><th>Meaning</th></tr>
+  <tr><td>GitHub</td><td>A free service that keeps files online</td></tr>
+  <tr><td>Repository</td><td>Your folder on GitHub. Your logs collect here</td></tr>
+  <tr><td>Private</td><td>Only you can see it</td></tr>
+  <tr><td>Token</td><td>A password Foundry uses to put files into your repository</td></tr>
+  <tr><td>Publish</td><td>Upload the log to the repository (and the site)</td></tr>
+  <tr><td>Cloudflare</td><td>A free service that shows the repository's files as a website</td></tr>
+  <tr><td>Deploy</td><td>Cloudflare building and putting up the site</td></tr>
+  <tr><td>Access</td><td>Cloudflare's lock. Only emails you allow get in</td></tr>
+</table>
+
+<h2>What you need</h2>
+<table>
+  <tr><th>Item</th><th>Cost</th><th>When</th></tr>
+  <tr><td>GitHub account</td><td>Free</td><td>Archive and Site</td></tr>
+  <tr><td>Cloudflare account</td><td>Free</td><td>Site only</td></tr>
+  <tr><td>Payment card</td><td>Not charged</td><td>Site only. Turning on Access asks for a card even on the Free plan. If it's a parent's card, ask them first</td></tr>
+</table>
+<p>The Access free plan covers up to 50 people, plenty for your players.</p>
+
+<h2>Step 1 — Make a repository on GitHub</h2>
+<ol>
+  <li>No GitHub account yet? Make one at <a href="https://github.com/signup">github.com/signup</a> (free). Otherwise just sign in.</li>
+  <li>Open <a href="https://github.com/new">github.com/new</a>.
+    <span class="see">→ The page for a new repository opens.</span></li>
+  <li>Type a name in <b>Repository name</b>. Use lowercase letters and <code>-</code> only, e.g. <code>session-logs</code></li>
+  <li>Choose <b>Private</b>.</li>
+  <li>Turn on <b>Add README</b>. (The module can't publish to an empty repository.)</li>
+  <li>Click the green <b>Create repository</b> button.
+    <span class="see">→ Your repository opens, with one file: <code>README.md</code>.</span></li>
+  <li>In the address bar, copy the <code>your-name/session-logs</code> part after <code>github.com/</code> into a notepad. You need it in Step 3.</li>
+</ol>
+
+<h2>Step 2 — Make a token (password)</h2>
+<p>The token is a password Foundry uses to upload files to the Step 1 repository. You'll make it work for that one repository only, and only for reading and writing files.</p>
+<ol>
+  <li>On GitHub, click your <b>profile picture</b> at the top right.
+    <span class="see">→ A menu opens.</span></li>
+  <li>Click <b>Settings</b>.</li>
+  <li>Click <b>Developer settings</b> at the bottom of the left menu.</li>
+  <li>On the left, click <b>Personal access tokens</b>.</li>
+  <li>Below it, click <b>Fine-grained tokens</b>.</li>
+  <li>Click <b>Generate new token</b>. If GitHub asks for your password again, enter it.
+    <span class="see">→ A long page for the new token opens.</span></li>
+  <li>Type any name in <b>Token name</b>, e.g. <code>Foundry session log</code></li>
+  <li>Pick a long <b>Expiration</b> (how long it works), e.g. 1 year. When it runs out, publishing stops and you need a new token.</li>
+  <li>Under <b>Repository access</b>, choose <b>Only select repositories</b>.</li>
+  <li>In the list that appears, pick the Step 1 repository (<code>session-logs</code>).</li>
+  <li>Under <b>Permissions</b>, find the <b>Contents</b> line in <b>Repository permissions</b>.</li>
+  <li>Set <b>Contents</b> to <b>Read and write</b>. Don't touch the other lines.</li>
+  <li>Click <b>Generate token</b> at the bottom.
+    <span class="see">→ A long text starting with <code>github_pat_</code> appears.</span></li>
+  <li>Copy that text and paste it into your notepad.</li>
+</ol>
+<p class="note">GitHub shows the token only once. If you lose it, delete it and make a new one. A token is like a password: don't show it to anyone on Discord or in a screen share.</p>
+
+<h2>Step 3 — Put it into Foundry</h2>
+<ol>
+  <li>Click <b>Open online settings</b> at the bottom of this guide window.
+    <span class="see">→ The "Online logs" window opens.</span></li>
+  <li>In <b>GitHub repository</b>, type the <code>your-name/session-logs</code> you noted in Step 1.</li>
+  <li>Leave <b>Branch</b> as <code>main</code>.</li>
+  <li>In <b>GitHub token</b>, paste the <code>github_pat_…</code> from Step 2.
+    <span class="see">→ It shows as dots. That's normal.</span></li>
+  <li>Leave the two Cloudflare fields empty.</li>
+  <li>Click <b>Save</b>.
+    <span class="see">→ "Online settings saved." appears for a moment.</span></li>
+</ol>
+<p>If the guide window is closed: the gear (⚙) tab in the right sidebar → <b>Configure Settings</b> → <b>Rutz's Session Chronicle</b> → <b>Online settings</b>.</p>
+<p>The token is stored in this browser only, and players never see it. To publish from another PC, enter it there once too.</p>
+
+<h2>Step 4 — Publish once</h2>
+<ol>
+  <li>Click the <b>book icon</b> above the chat input (or type <code>/chronicle</code>).</li>
+  <li>Click <b>Check speakers</b>.</li>
+  <li>Click <b>Publish to site</b>. It isn't grey any more.
+    <span class="see">→ "Published" appears at the bottom of the window.</span></li>
+  <li>Refresh your GitHub repository page (F5).
+    <span class="see">→ A <code>wrangler.jsonc</code> file and a <code>public</code> folder mean it worked.</span></li>
+</ol>
+<p class="note">For <b>Archive</b>, you're done. Every publish adds to the repository. See <b>Reading on your PC</b> below to open it.</p>
+
+<h2>Step 5 — Make the site on Cloudflare (Site only)</h2>
+<p>Do this after the first publish in Step 4. The <code>wrangler.jsonc</code> file in your repository tells Cloudflare: "show the <code>public</code> folder as a website".</p>
+<ol>
+  <li>Open <a href="https://dash.cloudflare.com">dash.cloudflare.com</a> and sign in. No account yet? Make one on that page (free).</li>
+  <li>In the left menu, click <b>Compute</b>.</li>
+  <li>Click <b>Workers &amp; Pages</b>.</li>
+  <li>Click <b>Create application</b>.</li>
+  <li>Click <b>Continue with GitHub</b>. The first time, GitHub asks you to allow the connection: approve it.</li>
+  <li>Pick the Step 1 repository (<code>session-logs</code>) from the list.
+    <span class="see">→ A page with several fields opens.</span></li>
+  <li>Fill in the fields as in the table below.</li>
+  <li>Click <b>Deploy</b>.
+    <span class="see">→ After about a minute a green mark appears. That means it worked.</span></li>
+  <li>Open the project's <b>Domains</b> tab and copy the address, like <code>https://session-logs.your-account.workers.dev</code>.</li>
+  <li>Back in Foundry, open <b>Online settings</b>.</li>
+  <li>Paste the address into <b>Site URL</b> and click <b>Save</b>.</li>
+</ol>
+<table>
+  <tr><th>Field</th><th>Value</th></tr>
+  <tr><td>Project name</td><td>The same as the Step 1 repository name (e.g. <code>session-logs</code>). It becomes the start of the site address</td></tr>
+  <tr><td>Build command</td><td>Empty</td></tr>
+  <tr><td>Deploy command</td><td><code>npx wrangler deploy</code> (leave it)</td></tr>
+  <tr><td>Preview command</td><td>Leave it</td></tr>
+  <tr><td>Enable Preview builds</td><td>Can be off (not used)</td></tr>
+  <tr><td>Protect with Cloudflare Access</td><td>Off (you turn it on in Step 6)</td></tr>
+  <tr><td>Advanced settings</td><td>Leave them</td></tr>
+</table>
+<p>From now on, Cloudflare rebuilds the site by itself every time you publish from Foundry.</p>
+<p class="note">If you gave the Project name a different name than the repository, type that same name into <b>Cloudflare project name</b> in the online settings and publish again.</p>
+
+<h2>Step 6 — Let only allowed emails in (Site only)</h2>
+<p>Cloudflare is renaming menus, so <b>Access</b> may show as <b>Access controls</b>.</p>
+<h3>A. Turn on Zero Trust (first time only)</h3>
+<ol>
+  <li>In the Cloudflare dashboard's left menu, click <b>Zero Trust</b>.</li>
+  <li>Type any name in <b>Team name</b>.</li>
+  <li>Choose the <b>Free</b> plan.</li>
+  <li>Enter the card details. It's the Free plan, so nothing is charged.</li>
+</ol>
+<h3>B. Turn on email-code login</h3>
+<ol>
+  <li>In Zero Trust, click <b>Settings</b>.</li>
+  <li>Click <b>Authentication</b>.</li>
+  <li>Look for <b>One-time PIN</b> under <b>Login methods</b>. If it's missing, click <b>Add</b> and add it.</li>
+</ol>
+<h3>C. Allow your players' emails</h3>
+<ol>
+  <li>Go back to <b>Workers &amp; Pages</b> and click your project (<code>session-logs</code>).</li>
+  <li>Click the <b>Access</b> tab at the end of the tab row. If you can't see it, click the › arrow.</li>
+  <li>Turn on <b>Protect this Worker behind Access</b>.</li>
+  <li>Choose <b>All traffic</b>.</li>
+  <li>Under <b>Authentication policy</b>, add your email and your players' emails.</li>
+  <li>Click <b>Apply Access</b>.</li>
+</ol>
+<p class="note">No place to add single emails? Zero Trust → <b>Access</b> → <b>Applications</b> → the app named after your project → <b>Policies</b> → Include, Selector <b>Emails</b>. Don't use <b>Email domain</b> with <code>gmail.com</code>: that lets every Gmail user in.</p>
+<h3>D. Check</h3>
+<ol>
+  <li>Open a private window in your browser (Chrome: Ctrl+Shift+N).</li>
+  <li>Go to your site address.
+    <span class="see">→ A Cloudflare login screen means it worked.</span></li>
+</ol>
+<p>To add a player later, add their email to the same policy.</p>
+
+<h2>How players get into the site</h2>
+<ol>
+  <li>Open the link and enter the email the GM added.</li>
+  <li>Enter the number code from the email. (In Gmail, check spam and Promotions too.)</li>
+</ol>
+<blockquote>Session logs: https://session-logs.your-account.workers.dev — enter your email and a code will arrive. Check spam if you don't see it.</blockquote>
+
+<h2>Reading on your PC</h2>
+<table>
+  <tr><th>Way</th><th>How</th></tr>
+  <tr><td>Files only</td><td><b>Save HTML file</b> in the export window → double-click the file</td></tr>
+  <tr><td>Archive</td><td>On the GitHub repository, <b>Code</b> → <b>Download ZIP</b> → unzip and double-click <code>public/index.html</code>. Download again after new publishes</td></tr>
+  <tr><td>Site</td><td><b>Download all</b> at the bottom left of the site → unzip and open <code>index.html</code>. For one session, <b>Save as HTML</b> on the session page</td></tr>
+</table>
+
+<h2>If you get stuck</h2>
+<table>
+  <tr><th>Problem</th><th>What to do</th></tr>
+  <tr><td><b>Publish to site</b> is grey</td><td>Normal for Files only. Otherwise check Step 3. The token is entered per browser</td></tr>
+  <tr><td>"The repository is empty"</td><td>Add a README on GitHub, then publish again</td></tr>
+  <tr><td>Error with <code>401</code></td><td>The token is wrong or ran out → make a new one (Step 2)</td></tr>
+  <tr><td>Error with <code>403</code> / <code>404</code></td><td>Check the <code>your-name/repository</code> spelling, the repository picked for the token, and <b>Contents: Read and write</b></td></tr>
+  <tr><td>Cloudflare failed: <code>Could not detect a directory containing static files</code></td><td>You connected before the first publish, so there's no <code>wrangler.jsonc</code> yet. Publish once from Foundry; Cloudflare tries again by itself</td></tr>
+  <tr><td>Cloudflare failed: the name doesn't match</td><td>Make <b>Cloudflare project name</b> in the online settings the same as Cloudflare's Project name → publish again</td></tr>
+  <tr><td>Published, but the site didn't change</td><td>Refresh after 1–2 minutes. Check the project's <b>Deployments</b> tab</td></tr>
+  <tr><td>Made it with <b>Continue to Pages</b> and get 404 or a blank page</td><td>In the Pages project, <b>Settings</b> → <b>Builds</b>: set the output directory to <code>public</code> → publish again</td></tr>
+  <tr><td>No login code email</td><td>Check spam. Emails that aren't allowed get no email at all. Check Step 6 B</td></tr>
+  <tr><td>The site opens without a login</td><td>Check Step 6 C again → try a private window</td></tr>
+  <tr><td>No book icon</td><td>Type <code>/chronicle</code> in chat, or Configure Settings → <b>Session log</b> → <b>Open export window</b>. You can set a hotkey in Configure Controls</td></tr>
+  <tr><td>Initials instead of a portrait</td><td>In the export window's speaker list, use the picture icon to change the image</td></tr>
+</table>
+
+<h2>More help</h2>
+<ul>
+  <li><a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens">GitHub — personal access tokens</a></li>
+  <li><a href="https://developers.cloudflare.com/workers/ci-cd/builds/">Cloudflare Workers — builds from Git</a></li>
+  <li><a href="https://developers.cloudflare.com/workers/configuration/cloudflare-access/">Cloudflare Workers — protect with Access</a></li>
+  <li><a href="https://developers.cloudflare.com/learning-paths/cybersafe/account-creation/create-zero-trust-org/">Cloudflare — create a Zero Trust organization</a></li>
+</ul>

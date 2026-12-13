@@ -1,0 +1,166 @@
+{
+  "RUTZCHR": {
+    "Title": "セッション記録の書き出し",
+    "Open": "セッション記録を書き出す",
+    "Initiative": "イニシアチブ",
+    "Tab": {
+      "Live": "今回のチャット",
+      "Legacy": "古いtxtを読み込む"
+    },
+    "Field": {
+      "Campaign": "キャンペーン",
+      "CampaignIdHint": "サイトのアドレスに使う英数字ID。キャンペーンごとに固定します。",
+      "Session": "セッション",
+      "TitlePh": "セッションのタイトル",
+      "DateHint": "空欄なら最初のメッセージの日付",
+      "Summary": "概要",
+      "SummaryPh": "一覧に表示する1〜2行（任意）"
+    },
+    "History": {
+      "Label": "最近の書き出し",
+      "Last": "前回の公開 {date}"
+    },
+    "Range": {
+      "Label": "範囲",
+      "Since": "前回の書き出し以降 ({n})",
+      "All": "チャット全体 ({n})",
+      "Custom": "期間",
+      "Count": "{n}件"
+    },
+    "Legacy": {
+      "File": "txtファイル",
+      "Pick": "ファイルを選択",
+      "Mappings": "旧 mappings.json",
+      "MappingsHint": "旧変換ツールの名前→画像の表を別名として読み込みます",
+      "MappingsDone": "別名を{n}件読み込みました",
+      "Hint": "Foundryの「チャットログを書き出し」txt。番号・タイトルはファイル名（キャンペーン_30話_タイトル）から読みます。"
+    },
+    "Speakers": {
+      "Title": "話者 {n}人",
+      "Missing": "画像なし {n}",
+      "Check": "話者を確認",
+      "Recheck": "もう一度確認",
+      "Pick": "画像を変更（次回も記憶）",
+      "Crop": "顔の位置を調整",
+      "Reset": "自動選択に戻す"
+    },
+    "Source": {
+      "stamp": "プレイ中に記録",
+      "token": "トークン",
+      "actor": "アクター",
+      "user": "ユーザーアバター",
+      "alias": "手動で指定",
+      "compendium": "コンペンディウムのアート",
+      "missing": "画像を読み込めない",
+      "none": "画像なし"
+    },
+    "Crop": {
+      "Title": "顔の位置",
+      "Hint": "ドラッグで移動、ホイール・スライダーで拡大",
+      "Reset": "初期値",
+      "Save": "保存"
+    },
+    "DeleteAfter": "公開後、書き出したメッセージをチャットから削除",
+    "DeleteConfirm": {
+      "Title": "チャットの整理",
+      "Body": "書き出したメッセージ{n}件をチャットから削除しますか？元に戻せません。"
+    },
+    "SaveHtml": "HTMLファイルを保存",
+    "Publish": "サイトに公開",
+    "Mark": {
+      "Speaker": "場面"
+    },
+    "Status": {
+      "Index": "コンペンディウムの名前を読み込み中 {i}/{n}",
+      "Match": "名前を照合中 {i}/{n}",
+      "Avatars": "肖像画を作成中 {i}/{n}",
+      "Inline": "カード画像 {i}/{n}",
+      "Ready": "メッセージ{n}件の準備完了",
+      "Html": "HTMLを作成中…",
+      "HtmlDone": "HTMLファイルを保存しました",
+      "Connect": "GitHubに接続中…",
+      "Upload": "アップロード中 {i}/{n}",
+      "Commit": "コミット中…",
+      "Published": "公開完了（{n}ファイル変更）。まもなくサイトに反映されます。",
+      "Read": "メッセージを読み込み中 {i}/{n}"
+    },
+    "Errors": {
+      "GMOnly": "GMのみ使用できます。",
+      "NoMessages": "選択した範囲にメッセージがありません。",
+      "NoTxt": "先にtxtファイルを選択してください。",
+      "NoRepo": "先にオンライン設定でGitHubリポジトリとトークンを入力してください。",
+      "NoRepoShort": "オンライン設定でリポジトリとトークンが必要",
+      "EmptyRepo": "リポジトリが空です。GitHubでREADMEを作ってからもう一度試してください。",
+      "ImageLoad": "画像を読み込めません。",
+      "Mappings": "mappings.jsonを読み込めませんでした"
+    },
+    "Settings": {
+      "Menu": {
+        "Name": "セッション記録",
+        "Label": "書き出しウィンドウを開く",
+        "Hint": "チャット上のボタンと同じウィンドウです。ボタンがなければ /記録 で開きます。"
+      },
+      "Repo": {
+        "Name": "GitHubリポジトリ",
+        "Hint": "owner/repo の形式。非公開リポジトリ推奨。"
+      },
+      "Branch": {
+        "Name": "ブランチ"
+      },
+      "CfName": {
+        "Name": "Cloudflareのプロジェクト名",
+        "Hint": "Cloudflareのプロジェクト名と同じに。例: gm-logs"
+      },
+      "SiteUrl": {
+        "Name": "サイトのアドレス",
+        "Hint": "例: https://gm-logs.アカウント名.workers.dev（公開後のリンク用）"
+      },
+      "Token": {
+        "Name": "GitHubトークン",
+        "Hint": "このブラウザにだけ保存されます。リポジトリのContents読み書き権限のみ。"
+      },
+      "Stamp": {
+        "Name": "プレイ中に肖像画を記録",
+        "Hint": "メッセージに話者の画像パスを残し、トークン削除後も見つけられます。"
+      }
+    },
+    "Guide": {
+      "Title": "セットアップガイド",
+      "OpenSettings": "オンライン設定を開く",
+      "OpenExport": "書き出しウィンドウを開く",
+      "LoadError": "ガイドを読み込めませんでした。"
+    },
+    "Transfer": {
+      "Title": "接続設定の移行",
+      "Hint": "接続はこのブラウザに記憶され、他のワールドでも使えます。別のPCへはファイルで移します。",
+      "World": "このワールド",
+      "Browser": "このブラウザ",
+      "None": "なし",
+      "UseSaved": "このブラウザの設定を使う",
+      "Import": "ファイルから読み込む",
+      "Export": "ファイルに書き出す",
+      "WithToken": "GitHub トークンも含める（ファイルを人に渡さないでください）",
+      "Applied": "接続設定を適用しました: {repo}",
+      "NoToken": "このブラウザにトークンがありません。オンライン設定で入力してください。",
+      "BadFile": "接続設定ファイルではありません。"
+    },
+    "Online": {
+      "Title": "オンライン記録",
+      "Intro": "GitHubの保管庫やサイトに記録を上げるときだけ必要です。",
+      "GitHub": "GitHub保管庫",
+      "Cloudflare": "Cloudflareサイト（任意）",
+      "Save": "保存",
+      "Saved": "オンライン設定を保存しました。",
+      "Menu": {
+        "Name": "オンライン記録",
+        "Label": "オンライン設定",
+        "Hint": "GitHub保管庫・サイトの接続。HTMLファイル保存には不要です。"
+      }
+    },
+    "Card": {
+      "Speaker": "セッション記録",
+      "Text": "セッション記録をオンラインにも残したいときは、このボタンを押してガイドに従ってください。",
+      "Button": "セットアップガイドを開く"
+    }
+  }
+}

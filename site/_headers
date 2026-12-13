@@ -1,0 +1,21 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: same-origin
+
+/data/img/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/catalog.js
+  Cache-Control: no-cache
+
+/data/catalog.json
+  Cache-Control: no-cache
+
+/data/s/*
+  Cache-Control: no-cache
+
+/app.js
+  Cache-Control: no-cache
+
+/style.css
+  Cache-Control: no-cache
